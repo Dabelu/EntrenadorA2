@@ -16,6 +16,7 @@ En [Releases](https://github.com/Dabelu/EntrenadorA2/releases/latest):
 
 - **Cualquier sistema:** `EntrenadorA2.html`. Ábrelo con el navegador; no necesita conexión ni instalación.
 - **Windows:** `EntrenadorA2-Windows.zip`. Descomprime y abre el `.exe`, no se instala. No está firmado: si SmartScreen avisa, «Más información» y «Ejecutar de todas formas».
+- **Mac:** `EntrenadorA2-Mac.dmg`, para Apple Silicon e Intel con macOS 13 o posterior. Ábrelo y arrastra la app a Aplicaciones. No está certificada por Apple, así que macOS la bloquea la primera vez: intenta abrirla, ve a Ajustes del Sistema > Privacidad y seguridad y pulsa «Abrir igualmente».
 - **Linux:** el `.AppImage`. Dale permiso de ejecución y ábrelo.
 
 El progreso se guarda en tu navegador o en tu equipo. No se envía a ningún sitio.
@@ -55,6 +56,7 @@ npm install
 npm test                    # genera EntrenadorA2.html y lo prueba (necesita Chrome)
 cd desktop && npm install
 npm run dist                # programas de Windows y Linux en dist-desktop/
+npm run dist:mac            # DMG de Mac, solo desde un Mac
 ```
 
 ## Licencia
